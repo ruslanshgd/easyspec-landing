@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ИзиСпека — Figma-плагин: статическая и живая спека прямо на канвасе</title>
+  <meta name="description" content="ИзиСпека рисует на канвасе Figma статические и живые спецификации: размеры и отступы, цвета, эффекты и свойства компонентов.">
+
+  <!-- Open Graph / Telegram, VK, Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ruslanshgd.github.io/izispeka/">
+  <meta property="og:title" content="ИзиСпека — Figma-плагин спецификаций для макетов">
+  <meta property="og:description" content="Создавайте живые и статические спеки прямо в Figma: размеры и отступы, цвета, эффекты и свойства компонентов.">
+  <meta property="og:image" content="https://ruslanshgd.github.io/izispeka/images/SpecReady.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ИзиСпека — Figma-плагин спецификаций для макетов">
+  <meta name="twitter:description" content="Живая и статическая спека: размеры, отступы и свойства макета в одном плагине.">
+  <meta name="twitter:image" content="https://ruslanshgd.github.io/izispeka/images/SpecReady.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ═══ Nav ═══ -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">
+      <span class="dot"></span>
+      <span>ИзиСпека</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#modes">Режимы</a></li>
+      <li><a href="#settings">Интерфейс</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="https://www.donationalerts.com/r/ruslan_uxui" target="_blank" rel="noopener" class="nav-btn nav-btn--donate">Поблагодарить</a>
+      <a href="https://www.figma.com/community/plugin/1610309984643189027" target="_blank" rel="noopener" class="nav-btn nav-btn--download">Скачать плагин</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══ Hero ═══ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">Бесплатный плагин для Figma</div>
+    <h1 class="hero-title">
+      Спецификация макетов прямо на&nbsp;канвасе <span class="highlight">в&nbsp;один клик</span>
+    </h1>
+    <p class="subtitle">
+      ИзиСпека рисует рядом с макетом аккуратную спеку: размеры и отступы, цвета, эффекты и свойства компонентов.
+    </p>
+    <div class="hero-cta">
+      <a href="https://www.figma.com/community/plugin/1610309984643189027" target="_blank" rel="noopener" class="btn-primary">
+        <i data-lucide="download"></i>
+        <span>Скачать плагин</span>
+      </a>
+    </div>
+
+    <div class="hero-image">
+      <button type="button" class="img-preview-trigger" data-src="images/SpecReady.png" data-srcset="images/SpecReady.png 1x, images/SpecReady.png 2x" aria-label="Открыть в полном размере">
+        <img src="images/SpecReady.png" srcset="images/SpecReady.png 1x, images/SpecReady.png 2x" alt="" loading="lazy">
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Storytelling: Problem → What if ═══ -->
+<section class="storytelling">
+  <div class="container">
+    <p class="paragraph paragraph-large mb-6">Рисовать спеку вручную — долго. Хочется тратить время на дизайн и сценарии, а не на раскладку стрелочек и подписей.</p>
+    <p class="paragraph paragraph-large mb-6">Стрелки, бейджи и текст легко забыть обновить после изменений в макете — спека начинает врать разработчикам.</p>
+    <p class="paragraph paragraph-large mb-6">А если спека появлялась бы автоматически — прямо в Figma, без ручной разметки?</p>
+    <p class="paragraph paragraph-large font-weight-600">ИзиСпека берёт любой фрейм и рисует рядом живой и статический вариант спецификации.</p>
+  </div>
+</section>
+
+<!-- (Блок возможностей удалён по актуальному позиционированию плагина) -->
+
+<!-- ═══ Modes ═══ -->
+<section id="modes">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Режимы плагина</span>
+      <h2>Два режима под разные задачи</h2>
+      <p class="subtitle">
+        Когда нужно зафиксировать макет навсегда — используйте статическую ИзиСпеку. Когда важна быстрая проверка — включайте живую.
+      </p>
+    </div>
+
+    <div class="modes-grid">
+      <div class="mode-card">
+        <div class="mode-card-image">
+          <button type="button" class="img-preview-trigger" data-src="images/SpecReady.png" data-srcset="images/SpecReady.png 1x, images/SpecReady.png 2x" aria-label="Открыть в полном размере">
+            <img src="images/SpecReady.png" srcset="images/SpecReady.png 1x, images/SpecReady.png 2x" alt="" loading="lazy">
+          </button>
+        </div>
+        <div class="mode-card-body">
+          <div class="mode-tag">Статическая ИзиСпека</div>
+          <h3>SPEC‑фрейм справа от макета</h3>
+          <p>Плагин создаёт отдельный SPEC‑фрейм, который остаётся на канвасе и живёт вместе с макетом — удобно для хенд‑оффа.</p>
+        </div>
+      </div>
+
+      <div class="mode-card">
+        <div class="mode-card-image">
+          <button type="button" class="img-preview-trigger" data-src="images/LiveMode.png" data-srcset="images/LiveMode.png 1x, images/LiveMode.png 2x" aria-label="Открыть в полном размере">
+            <img src="images/LiveMode.png" srcset="images/LiveMode.png 1x, images/LiveMode.png 2x" alt="" loading="lazy">
+          </button>
+        </div>
+        <div class="mode-card-body">
+          <div class="mode-tag">Живая ИзиСпека</div>
+          <h3>Оверлей поверх выделения</h3>
+          <p>При выделении элемента плагин рисует поверх него размеры и отступы, а в панели показывает расшифровку свойств.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-divider"></div></div>
+
+<!-- ═══ Plugin UI ═══ -->
+<section id="settings">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-label">Интерфейс плагина</span>
+      <h2>Две вкладки — статическая и живая спека</h2>
+      <p class="subtitle">
+        Вся логика плагина собрана в одном компактном окне: сверху переключатель режимов, ниже — несколько понятных настроек и кнопки действий.
+      </p>
+    </div>
+
+    <!-- Tab 1: ИзиСпека -->
+    <div class="showcase-row" style="margin-bottom: 80px;">
+      <div class="showcase-text">
+        <span class="section-label">Вкладка «ИзиСпека»</span>
+        <h3>Создание статической спеки</h3>
+        <p>
+          Здесь настраивается, как именно будет выглядеть SPEC‑фрейм справа от макета: источник, тип превью и дополнительные секции.
+        </p>
+        <ul class="settings-list">
+          <li>Источник: <strong>Выделение</strong> или <strong>Вся страница</strong>.</li>
+          <li>Чекбокс «Отдельная спека для каждого выделения» — для пакетной генерации SPEC‑фреймов.</li>
+          <li>Превью: <strong>Копия макета</strong> или <strong>Снимок (PNG)</strong>.</li>
+          <li>Блок «Оверлеи»: показывать ли линии и бейджи размеров и отступов.</li>
+          <li>Опция «Добавлять вложенные компоненты и элементы» — карточки для внутренних инстансов.</li>
+          <li>Опция «Добавлять спеку по свойствам и вариантам компонентов» — блок «Свойства / Варианты».</li>
+          <li>Кнопки «Создать спеку» и «Пересоздать спеку» — на всю ширину, одна строка.</li>
+        </ul>
+      </div>
+      <div class="showcase-image">
+        <button type="button" class="img-preview-trigger img-plugin" data-src="images/PluginUI.png" data-srcset="images/PluginUI.png 1x, images/PluginUI.png 2x" aria-label="Открыть в полном размере">
+          <img src="images/PluginUI.png" srcset="images/PluginUI.png 1x, images/PluginUI.png 2x" alt="" loading="lazy">
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab 2: Живая ИзиСпека -->
+    <div class="showcase-row reverse">
+      <div class="showcase-text">
+        <span class="section-label">Вкладка «Живая ИзиСпека»</span>
+        <h3>Инспекция выделенного элемента</h3>
+        <p>
+          Эта вкладка показывает живой оверлей поверх выделения и карточку «Значения» с основными параметрами, которые можно копировать.
+        </p>
+        <ul class="settings-list">
+          <li>Пустое состояние с подсказкой, если ничего не выделено.</li>
+          <li>При выделении элемента появляется карточка «Значения» с группировкой свойств.</li>
+          <li>Отдельная иконка копирования по hover на строку значения.</li>
+          <li>Кнопка «Создать спеку» внизу вкладки — на всю ширину, закреплена по низу окна.</li>
+          <li>Живые оверлеи `SPEC__LIVE_OVERLAY*` автоматически удаляются при снятии выделения или смене вкладки.</li>
+        </ul>
+      </div>
+      <div class="showcase-image">
+        <button type="button" class="img-preview-trigger img-plugin" data-src="images/LiveMode.png" data-srcset="images/LiveMode.png 1x, images/LiveMode.png 2x" aria-label="Открыть в полном размере">
+          <img src="images/LiveMode.png" srcset="images/LiveMode.png 1x, images/LiveMode.png 2x" alt="" loading="lazy">
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="container"><div class="section-divider"></div></div>
+
+<!-- ═══ Image modal (lightbox) ═══ -->
+<div id="img-modal" class="img-modal" role="dialog" aria-modal="true" aria-label="Просмотр изображения" hidden>
+  <button type="button" class="img-modal-close" aria-label="Закрыть">&times;</button>
+  <div class="img-modal-backdrop"></div>
+  <div class="img-modal-content">
+    <img src="" srcset="" alt="" class="img-modal-img">
+  </div>
+</div>
+
+<!-- ═══ Footer ═══ -->
+<footer class="footer">
+  <div class="container">
+    <p>ИзиСпека — бесплатный Figma‑плагин для спецификаций макетов.</p>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
